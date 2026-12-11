@@ -1,0 +1,16 @@
+# 依赖清单
+#
+# 运行期：仅使用 Python 3.11 标准库，无需联网、无需安装任何第三方包。
+#
+# 可选：处理旧版 .doc / .xls 的「限制编辑」时，需借助本机 Office / WPS 的
+# COM 接口，此时要求 pywin32。未安装时程序自动降级，docx / xlsx / pptx
+# 的全部功能不受影响。
+#
+# 本目录 wheels\ 内已随包附带两个位数的轮子：
+#   pywin32-311-cp311-cp311-win32.whl       32 位 Python 3.11
+#   pywin32-311-cp311-cp311-win_amd64.whl   64 位 Python 3.11
+#
+# 安装（按当前解释器自动选轮子，全程不联网）：
+#   py -3.11 office_unlock.py --install-deps
+
+pywin32==311
