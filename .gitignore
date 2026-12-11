@@ -1,0 +1,19 @@
+# 运行产物
+运行日志.txt
+__pycache__/
+*.pyc
+*.pyo
+*.unlocktmp
+
+# 本地备份与测试文档
+_unlock_backup/
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+
+# 编辑器
+.vscode/
+.idea/
